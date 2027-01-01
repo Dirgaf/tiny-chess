@@ -1,0 +1,4 @@
+Puzzle #25 — Mate in 1 (White to move)
+
+FEN: 7K/k7/8/1Q6/8/8/8/6R1 w - - 0 1
+Solution: Ra1#
