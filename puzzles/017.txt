@@ -1,0 +1,4 @@
+Puzzle #17 — Mate in 1 (White to move)
+
+FEN: 4BQ2/8/p7/k7/8/8/2K5/8 w - - 0 1
+Solution: Qc5#
