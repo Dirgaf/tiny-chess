@@ -1,0 +1,4 @@
+Puzzle #97 — Mate in 1 (White to move)
+
+FEN: 8/8/4N3/7k/3K4/8/6Q1/8 w - - 0 1
+Solution: Qg5#
