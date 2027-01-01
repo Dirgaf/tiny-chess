@@ -1,0 +1,4 @@
+Puzzle #69 — Mate in 1 (White to move)
+
+FEN: 6R1/8/3R4/8/8/1K6/7k/8 w - - 0 1
+Solution: Rh6#
