@@ -1,0 +1,4 @@
+Puzzle #34 — Mate in 1 (White to move)
+
+FEN: 6k1/4Q3/3R4/8/3K4/8/8/8 w - - 0 1
+Solution: Rd8#
