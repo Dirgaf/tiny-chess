@@ -1,0 +1,4 @@
+Puzzle #81 — Mate in 1 (White to move)
+
+FEN: 8/6K1/3p4/1R6/8/8/k7/6Q1 w - - 0 1
+Solution: Qa7#
