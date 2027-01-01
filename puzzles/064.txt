@@ -1,0 +1,4 @@
+Puzzle #64 — Mate in 1 (White to move)
+
+FEN: 8/8/8/8/2Q5/k7/7R/5K2 w - - 0 1
+Solution: Ra2#
