@@ -1,0 +1,4 @@
+Puzzle #56 — Mate in 1 (White to move)
+
+FEN: 1Q2R3/5K2/k7/p7/8/8/8/8 w - - 0 1
+Solution: Re6#
