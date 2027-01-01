@@ -1,0 +1,4 @@
+Puzzle #35 — Mate in 1 (White to move)
+
+FEN: 1K6/8/1Q6/8/8/8/6Q1/2k5 w - - 0 1
+Solution: Qbg1#
