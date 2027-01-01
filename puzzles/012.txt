@@ -1,0 +1,4 @@
+Puzzle #12 — Mate in 1 (White to move)
+
+FEN: 8/8/4Q3/7K/8/k7/B7/8 w - - 0 1
+Solution: Qb3#
