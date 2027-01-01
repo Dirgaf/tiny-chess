@@ -1,0 +1,4 @@
+Puzzle #79 — Mate in 1 (White to move)
+
+FEN: k7/2B5/8/8/8/2K5/1Q6/8 w - - 0 1
+Solution: Qb8#
