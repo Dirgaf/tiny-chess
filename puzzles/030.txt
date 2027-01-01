@@ -1,0 +1,4 @@
+Puzzle #30 — Mate in 1 (White to move)
+
+FEN: 8/7Q/8/8/3N2K1/8/8/2k5 w - - 0 1
+Solution: Qc2#
