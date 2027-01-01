@@ -1,0 +1,4 @@
+Puzzle #46 — Mate in 1 (White to move)
+
+FEN: K6Q/8/1R6/8/k7/8/8/8 w - - 0 1
+Solution: Qa1#
