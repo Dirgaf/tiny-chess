@@ -1,0 +1,4 @@
+Puzzle #21 — Mate in 1 (White to move)
+
+FEN: 8/5R2/8/7k/8/8/5KR1/8 w - - 0 1
+Solution: Rh7#
