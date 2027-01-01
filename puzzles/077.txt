@@ -1,0 +1,4 @@
+Puzzle #77 — Mate in 1 (White to move)
+
+FEN: 1k6/7Q/8/4K3/8/8/3Q4/8 w - - 0 1
+Solution: Qd8#
