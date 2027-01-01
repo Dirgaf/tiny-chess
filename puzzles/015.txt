@@ -1,0 +1,4 @@
+Puzzle #15 — Mate in 1 (White to move)
+
+FEN: 8/8/8/4K3/8/R7/7Q/5k2 w - - 0 1
+Solution: Ra1#
