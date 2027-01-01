@@ -1,0 +1,4 @@
+Puzzle #38 — Mate in 1 (White to move)
+
+FEN: 3Q2K1/8/8/8/8/8/2R5/k7 w - - 0 1
+Solution: Qd1#
