@@ -1,0 +1,4 @@
+Puzzle #72 — Mate in 1 (White to move)
+
+FEN: 6R1/8/3K4/R7/8/8/7k/8 w - - 0 1
+Solution: Rh5#
