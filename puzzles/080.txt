@@ -1,0 +1,4 @@
+Puzzle #80 — Mate in 1 (White to move)
+
+FEN: R7/8/8/3K4/3p4/8/7Q/2k5 w - - 0 1
+Solution: Ra1#
