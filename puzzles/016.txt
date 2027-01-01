@@ -1,0 +1,4 @@
+Puzzle #16 — Mate in 1 (White to move)
+
+FEN: 1Q6/8/8/8/k7/4K3/5R2/8 w - - 0 1
+Solution: Ra2#
