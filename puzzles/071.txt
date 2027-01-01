@@ -1,0 +1,4 @@
+Puzzle #71 — Mate in 1 (White to move)
+
+FEN: 8/4K3/8/8/8/2R5/7R/k7 w - - 0 1
+Solution: Rc1#
