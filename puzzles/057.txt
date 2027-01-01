@@ -1,0 +1,4 @@
+Puzzle #57 — Mate in 1 (White to move)
+
+FEN: 8/K7/8/4R3/8/8/1R6/6k1 w - - 0 1
+Solution: Re1#
