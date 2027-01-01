@@ -1,0 +1,4 @@
+Puzzle #23 — Mate in 1 (White to move)
+
+FEN: 8/8/8/8/8/2K1R3/3Q4/7k w - - 0 1
+Solution: Re1#
