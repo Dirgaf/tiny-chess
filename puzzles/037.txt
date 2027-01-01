@@ -1,0 +1,4 @@
+Puzzle #37 — Mate in 1 (White to move)
+
+FEN: 6k1/5R2/8/1Q6/3K4/8/8/8 w - - 0 1
+Solution: Qe8#
