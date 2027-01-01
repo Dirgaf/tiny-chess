@@ -1,0 +1,4 @@
+Puzzle #5 — Mate in 1 (White to move)
+
+FEN: 4K1R1/8/8/2R5/8/4p2k/8/8 w - - 0 1
+Solution: Rh5#
