@@ -1,0 +1,4 @@
+Puzzle #14 — Mate in 1 (White to move)
+
+FEN: 8/1R6/8/6R1/8/8/1K6/7k w - - 0 1
+Solution: Rh7#
