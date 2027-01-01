@@ -1,0 +1,4 @@
+Puzzle #76 — Mate in 1 (White to move)
+
+FEN: 5k2/KQ6/8/8/8/3Q4/8/8 w - - 0 1
+Solution: Qd8#
