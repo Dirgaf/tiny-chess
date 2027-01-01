@@ -1,0 +1,4 @@
+Puzzle #67 — Mate in 1 (White to move)
+
+FEN: 6K1/8/5Q2/8/2p3N1/8/8/7k w - - 0 1
+Solution: Qf1#
