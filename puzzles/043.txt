@@ -1,0 +1,4 @@
+Puzzle #43 — Mate in 1 (White to move)
+
+FEN: 2Q4K/k7/8/8/8/7Q/8/8 w - - 0 1
+Solution: Qe3#
