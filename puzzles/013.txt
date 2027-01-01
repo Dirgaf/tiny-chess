@@ -1,0 +1,4 @@
+Puzzle #13 — Mate in 1 (White to move)
+
+FEN: K7/8/8/8/8/4R3/5R2/2k5 w - - 0 1
+Solution: Re1#
